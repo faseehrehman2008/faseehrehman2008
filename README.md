@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Faseeh Ur Rehman</h1>
-<h3 align="center">A Aspiring AI Engineer from Pakistan</h3>
+<h3 align="center">An Aspiring AI Engineer from Pakistan</h3>
 
 - 🔭 I’m currently working on [Nova Core](https://novacore-aiagent.netlify.app/)
 
